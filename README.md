@@ -1,2 +1,3 @@
-# mini-weather-app-my0c
+# Mini Weather App My0C
+
 A repository to test GitHub automation for issue management.
